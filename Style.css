@@ -1,0 +1,174 @@
+body {
+      font-family: 'Calibri', 'Calibri Body', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+    }
+    .container {
+      display: flex;
+      max-width: 1000px;
+      margin: 20px auto;
+      background: #ffffff; 
+      gap: 24px;           
+      padding: 20px 0;     
+    }
+    .left {
+      width: 30%;
+      background: #f4f3f3;               
+      padding: 20px;
+      box-sizing: border-box;
+      
+    }
+    .right {
+      width: 70%;
+      background: #f4f3f3;                
+      padding: 20px;
+      box-sizing: border-box;
+      
+    }
+      .profile-pic img {
+     width: 200px;       
+    height: 200px;
+    border-radius: 50%; 
+    object-fit: cover;
+    }
+
+    .profile-pic {
+      position: relative;
+  text-align: center;
+  margin-bottom: 18px;
+    }
+  
+    h1 {
+      font-size: 28px;
+      color: #0c94be;
+      margin: 10px 0;
+    }
+    h2 {
+      position: relative;
+      font-size: 22px;
+      color: #0c0c0c;
+      margin-top: 20px;
+      padding-bottom: 5px;
+      
+    }
+    .left h2 {
+      text-align: center;
+    }
+    h3 {
+      font-size: 18px;
+    }
+    p, li {
+      font-size: 16px;
+      line-height: 1.5;
+      color: #6d6c6c;
+    }
+    /* Section divider */
+    .section {
+      position: relative;
+      margin-bottom: 40px;
+      padding-bottom: 18px;
+    }
+
+    .section:not(:last-child)::after {
+      content: "";
+      display: block;
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      height: 5px; /* Increased from 2px to 5px for boldness */
+      width: 100%;
+      background: linear-gradient(
+        to right,
+        #33c6dc 0 40px,
+        #ddd 40px 100%
+      );
+      border-radius: 3px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    .skills span {
+      display: inline-block;
+      background: #6d6c6c;
+      color: #fff;
+      padding: 5px 10px;
+      margin: 5px 5px 0 0;
+      border-radius: 4px;
+      font-size: 12px;
+    }
+    .skills ul {
+      padding-left: 18px;
+      margin: 0;
+      
+      
+    }
+    .contact p {
+      font-size: 13px;
+      margin: 5px 0;
+    }
+    .hobbies i {
+      font-size: 24px;
+      margin-right: 10px;
+    }
+    .job-title {
+      font-weight: bold;
+      color: #6d6c6c;
+    }
+    .job-company {
+      font-style: italic;
+    }
+    .projects-list {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .project-row {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+    .project-name {
+      flex: 0 0 155px;
+      font-weight: bold;
+      color: #6d6c6c;
+      min-width: 90px;
+      font-size: 1.1em;
+    }
+    .project-date {
+      font-weight: normal;
+      font-size: 0.85em;
+      color: #888;
+      margin-top: 4px;
+    }
+    .project-desc {
+      flex: 1 1 0;
+    }
+    .project-type {
+      font-weight: bold;
+      color: #6d6c6c;
+      margin-bottom: 6px;
+      font-size: 0.97em;
+    }
+    .hobby-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      list-style: none;
+      padding-left: 0;
+      margin: 0;
+    }
+    .hobby-list li {
+      display: flex;
+      align-items: center;
+      font-size: 17px;
+    }
+    .hobby-list i {
+      margin-right: 6px;
+      color: #33c6dc;
+      font-size: 18px;
+    }
+    h1, h2, h3 {
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
